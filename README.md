@@ -8,10 +8,11 @@
 
 ## Available on eBay
 
+Check the DitroniX website for ESPuno Pi Zero boards, kit options and compatible accessories. Check the eBay store for current listings.
+
 <p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
 
-
- - **ESPuno Pi Zero** [ESP32-C6-1](https://www.ebay.co.uk/itm/326650157476)
+- **ESPuno Pi Zero** [ESP32-C6-1](https://www.ebay.co.uk/itm/326650157476)
  - **ESPuno Pi Zero** [ESP32-C6-1U (IPEX MHF3)](https://www.ebay.co.uk/itm/326650157518)
 
 ## Product Information
