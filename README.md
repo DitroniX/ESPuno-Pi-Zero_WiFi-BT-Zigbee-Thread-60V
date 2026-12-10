@@ -8,6 +8,9 @@
 
 ## Available on eBay
 
+<p align="center"><a href="https://ditronix.net/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX%20Shop.png" alt="DitroniX Shop" width="49%"></a> <a href="https://www.ebay.co.uk/usr/ditronixuk"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/eBay%20Shop.png" alt="DitroniX eBay Store" width="49%"></a></p>
+
+
  - **ESPuno Pi Zero** [ESP32-C6-1](https://www.ebay.co.uk/itm/326650157476)
  - **ESPuno Pi Zero** [ESP32-C6-1U (IPEX MHF3)](https://www.ebay.co.uk/itm/326650157518)
 
@@ -205,7 +208,6 @@ Examples of native development board drivers which supports ESPuno Pi Zero UART 
 
 GitHub support for  ESPuno Pi Zero information, code and community discussions, presented on github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V
 
-[![Display-Type-B](https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX.net%20STEM%20IoT%20eBay.jpg?raw=true)](https://www.ebay.co.uk/usr/ditronixuk)
 
 Our STEM SDK boards and accessories are available from our online shop on [eBay](https://www.ebay.co.uk/usr/ditronixuk) 
 ## **Further Information**
