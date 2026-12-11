@@ -4,7 +4,7 @@
 
 **ESPuno Pi Zero** is a STEM Maker and Developer SDK board based on an Espressif ESP32-C6, featuring a wide operating voltage of 5-60V DC, powerful radio module and wrapped in a compact mechanical Pi Zero form.
 
-[![DitroniX WiKi Pages](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/GitGub%20WiKi.png?raw=true)](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki)
+[![DitroniX WiKi Pages](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/GitGub%20WiKi.png?raw=true)](https://ditronix.github.io/projects/espuno-pi-zero/)
 
 ## Available on eBay
 
@@ -33,9 +33,9 @@ ESPuno Pi Zero - Production - The antenna RF connector is an IPEX/3, smaller tha
  - Solar Energy Monitoring Projects - being powered directly from a 48V Battery for example.
  - Battery powered projects such as Robotics, Drones, Cars and Vehicles, Boats and University Projects.
  - Farming and Agricultural Projects.
- - Learning about interfacing [RS-485](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/What-is-RS%E2%80%90485) Serial Communication.
+ - Learning about interfacing [RS-485](https://ditronix.github.io/projects/espuno-pi-zero/What-is-RS%E2%80%90485.html) Serial Communication.
  - MODBUS RTU (Remote Terminal Unit), Control.
- - [DMX / DMX512](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/DMX-Lighting-Control) Lighting Controller, Analyser and Interface.
+ - [DMX / DMX512](https://ditronix.github.io/projects/espuno-pi-zero/DMX-Lighting-Control.html) Lighting Controller, Analyser and Interface.
  - Industrial applications, Test Systems, Development and MODBUS Sensors, Monitoring, SCADA or PLC's.
 
 **This has been launched on KickStarter**   [Kickstater](https://www.kickstarter.com/projects/ditronix/espuno-pi-zero)
@@ -77,7 +77,7 @@ The Raspberry Pi GPIO's are controlled and driven from the ESP32-C6 and GPIO Exp
 -   25-04-23 - [Update](https://www.kickstarter.com/projects/ditronix/espuno-pi-zero/posts/4366165) Warm and Welcome Response in the First Few Days.
 -   25-04-15 - Launched on [Kickstarter](https://www.kickstarter.com/projects/ditronix/espuno-pi-zero/)
 -   25-04-12 - New [YouTube video](https://www.youtube.com/watch?v=wMoDYLhX5uE) produced and also the ESPuno Pi Zero project submitted to the dragons in the KickStarter world.
--   25-04-05 - Proto boards tested and looking great!.  Production board schematic and layout changes finalised. Added [DMX](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/DMX-Lighting-Control) Lighting Controller capability.  Preparing for pre-production and KickStarter Launch in April.
+-   25-04-05 - Proto boards tested and looking great!.  Production board schematic and layout changes finalised. Added [DMX](https://ditronix.github.io/projects/espuno-pi-zero/DMX-Lighting-Control.html) Lighting Controller capability.  Preparing for pre-production and KickStarter Launch in April.
 -   25-03-23 - Boards now being tested in preparation for KickStarter Launch in April.
 -   25-02-27 - Prototype board being fabricated / SMT populated.
 -   25-02-22 - Prototype schematic and board layout. 
@@ -112,16 +112,16 @@ ESPuno Pi Zero - Overview
 	 - External 5-60V DC 
 		 - Battery
 		 - Solar Panels
- - [RS-485](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/ESPuno-Pi-Zero-RS%E2%80%90485) Interface
+ - [RS-485](https://ditronix.github.io/projects/espuno-pi-zero/ESPuno-Pi-Zero-RS%E2%80%90485.html) Interface
 	 - Industry Standard MODBUS
-	 - [DMX](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/DMX-Lighting-Control) Lighting Controller Interface
- - [PCA9671](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/PCA9671-GPIO-Expander) GPIO Expander
+	 - [DMX](https://ditronix.github.io/projects/espuno-pi-zero/DMX-Lighting-Control.html) Lighting Controller Interface
+ - [PCA9671](https://ditronix.github.io/projects/espuno-pi-zero/PCA9671-GPIO-Expander.html) GPIO Expander
  	 - Pi Header Inputs and Outputs
- - [TMP102](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/TMP102-Temperature-Sensor) Digital Temperature Sensor
+ - [TMP102](https://ditronix.github.io/projects/espuno-pi-zero/TMP102-Temperature-Sensor.html) Digital Temperature Sensor
  - Voltage Regulators
 	 - 5V SMPS 600mA
 	 - 3V3 LDO 700mA
- - [GROVE Ecosystem](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/Grove-Ecosystem) 
+ - [GROVE Ecosystem](https://ditronix.github.io/projects/espuno-pi-zero/Grove-Ecosystem.html) 
 	 - Standardised I2C Expansion Interface
  - ADC Inputs
 	 - ESP32-C6 12-bit
@@ -219,7 +219,7 @@ Our STEM SDK boards and accessories are available from our online shop on [eBay]
 | [Code examples](Code/) for firmware and sketches | [Discussions](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/discussions) for questions and feedback |
 | [Datasheets and information](Datasheets%20and%20Information/) for hardware documentation | [Issues](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/issues) for bug reports and fixes |
 | [Certification](Certification/) for project and component records | [Contact DitroniX](https://ditronix.net/contact/) |
-| [Project wiki](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
+| [Project wiki](https://ditronix.github.io/projects/espuno-pi-zero/) for setup and technical guidance | [Other DitroniX projects](https://github.com/DitroniX?tab=repositories) |
 
 [Hackster](https://www.hackster.io/DitroniX) · [X / Twitter](https://twitter.com/DitroniX) · [LinkedIn](https://www.linkedin.com/in/g8puo/) · [Support the STEM projects](https://www.buymeacoffee.com/DitroniX)
 
