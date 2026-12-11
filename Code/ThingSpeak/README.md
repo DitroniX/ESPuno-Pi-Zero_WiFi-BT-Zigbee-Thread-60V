@@ -5,9 +5,11 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Integrations and applications
+
+| Example or folder | What it provides |
 | --- | --- |
-| [ESPuno Pi Zero - ThingSpeak](ESPuno%20Pi%20Zero%20-%20ThingSpeak/) | PlatformIO project files and examples. |
+| [ESPuno Pi Zero - ThingSpeak](ESPuno%20Pi%20Zero%20-%20ThingSpeak/) | Send example readings to a configured ThingSpeak channel. |
 <!-- /ditronix-code-index -->
 
 This folder contains Example Source Code and Information to help you develop and experiment, using the **ESPuno Pi Zero** board.
