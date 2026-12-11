@@ -43,7 +43,7 @@ Set the BOARD to any **ESP32-C6**.  Example board options include:
  1. Adafruit Feather ESP32-C6
  2. DFRobot Beetle ESP32-C6
 
-Also see this Wiki to find out how to easily setup your code: 	 https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/Arduino-IDE
+Also see this Wiki to find out how to easily setup your code: 	 https://ditronix.github.io/projects/espuno-pi-zero/Arduino-IDE.html
 
 
 ## * **PlatformIO**
@@ -60,7 +60,7 @@ The below example in *platfomio.ini* will configure the ESP32-C6.
 	 - board = esp32-c6-devkitm-1 
 	 - framework = arduino
 
-Also see this Wiki to find out how to easily setup your code:  https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/PlatformIO-Configuration
+Also see this Wiki to find out how to easily setup your code:  https://ditronix.github.io/projects/espuno-pi-zero/PlatformIO-Configuration.html
 
 ## * **ESPHome**
 
@@ -75,7 +75,7 @@ The below example will configure the ESP32-C6.
 	  - framework: type: esp-idf
 	  - sdkconfig_options: CONFIG_ESPTOOLPY_FLASHSIZE_4MB: y
 
-Also see this Wiki to find out how to easily setup your code: https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/Home-Assistant-and-ESPHome
+Also see this Wiki to find out how to easily setup your code: https://ditronix.github.io/projects/espuno-pi-zero/Home-Assistant-and-ESPHome.html
 
 ## * **Tasmota**
 
@@ -83,7 +83,7 @@ In Tasmota, you can:
 
 	  -  set a template based on ESP32-C6
 
-Also see this Wiki to find out how to easily setup your code:  https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/Tasmota
+Also see this Wiki to find out how to easily setup your code:  https://ditronix.github.io/projects/espuno-pi-zero/Tasmota.html
 
 ## * **MicroPython**
 
@@ -92,9 +92,9 @@ To flash, or program, the ESPuno Pi Zero board in [MicroPython](https://micropyt
 Details can be found [here] (https://docs.espressif.com/projects/esptool/en/latest/esp32c6/)
 
 Also see this Wiki to find out how to easily setup your code:  
-https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/MicroPython
+https://ditronix.github.io/projects/espuno-pi-zero/MicroPython.html
 
-Details can be found [here] (https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/LabVIEW)
+Details can be found [here] (https://ditronix.github.io/projects/espuno-pi-zero/LabVIEW.html)
 
 ## * **LabVIEW**
 This section is work in progress but with a focus on integrating the ESPuno Pi Zero, into the LabVIEW environment for training and experimenting.
