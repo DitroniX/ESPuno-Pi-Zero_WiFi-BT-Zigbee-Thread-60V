@@ -1,5 +1,7 @@
 ## * **ThingSpeak**
 
+**PlatformIO environment** · `esp32-c6-devkitm-1` (board `esp32-c6-devkitm-1`). Use this project’s `platformio.ini`. Build with `pio run -e esp32-c6-devkitm-1`, then add `-t upload` to upload.
+
 [**ThingSpeak**](https://thingspeak.mathworks.com/) is a cloud base service.  It is free for small IoT Projects.
 
 ThingSpeak (free version), offers up to four channels, each with 8 fields.   It is easy to setup and use, such as from IoT devices.

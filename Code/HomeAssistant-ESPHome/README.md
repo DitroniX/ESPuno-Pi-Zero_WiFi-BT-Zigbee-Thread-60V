@@ -1,5 +1,7 @@
 # ** ESPuno Pi Zero **
 
+**ESPHome setup** · Open [`espuno-pi-zero-multi-test.yaml`](espuno-pi-zero-multi-test.yaml). The YAML sets the board to `esp32-c6-devkitm-1`. Fill in any required `!secret` values in your local `secrets.yaml`. Validate the YAML in ESPHome Device Builder before installing it.
+
 <!-- ditronix-code-index -->
 ## Example index
 
