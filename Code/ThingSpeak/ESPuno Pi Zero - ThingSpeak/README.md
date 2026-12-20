@@ -1,3 +1,15 @@
+## Project files
+
+<!-- ditronix-project-tree -->
+```text
+ESPuno Pi Zero - ThingSpeak/
+├── src/
+│   └── main.cpp
+├── platformio.ini
+└── README.md
+```
+<!-- /ditronix-project-tree -->
+
 ## * **ThingSpeak**
 
 **PlatformIO environment** · `esp32-c6-devkitm-1` (board `esp32-c6-devkitm-1`). Use this project’s `platformio.ini`. Build with `pio run -e esp32-c6-devkitm-1`, then add `-t upload` to upload.
@@ -25,3 +37,7 @@ In src/main.cpp you can setup:
  -  Thingspeak credentials
 
 Simply then Compile and Flash.
+
+## Reference documents
+
+- [Board devices and functions](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/Board-Devices-and-Functions)

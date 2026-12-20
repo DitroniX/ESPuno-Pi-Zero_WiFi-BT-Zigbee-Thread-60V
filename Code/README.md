@@ -197,3 +197,6 @@ Code/
 ├── ThingSpeak/
 ```
 
+## Reference documents
+
+- [Board devices and functions](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/wiki/Board-Devices-and-Functions)
