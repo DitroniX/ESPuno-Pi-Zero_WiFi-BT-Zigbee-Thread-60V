@@ -33,7 +33,7 @@ ESPuno Pi Zero - Production - The antenna RF connector is an IPEX/3, smaller tha
  - Solar Energy Monitoring Projects - being powered directly from a 48V Battery for example.
  - Battery powered projects such as Robotics, Drones, Cars and Vehicles, Boats and University Projects.
  - Farming and Agricultural Projects.
- - Learning about interfacing [RS-485](https://ditronix.github.io/projects/espuno-pi-zero/What-is-RS%E2%80%90485.html) Serial Communication.
+ - Learning about interfacing [RS-485](https://ditronix.github.io/projects/espuno-pi-zero/What-is-RS-485.html) Serial Communication.
  - MODBUS RTU (Remote Terminal Unit), Control.
  - [DMX / DMX512](https://ditronix.github.io/projects/espuno-pi-zero/DMX-Lighting-Control.html) Lighting Controller, Analyser and Interface.
  - Industrial applications, Test Systems, Development and MODBUS Sensors, Monitoring, SCADA or PLC's.
@@ -112,7 +112,7 @@ ESPuno Pi Zero - Overview
 	 - External 5-60V DC 
 		 - Battery
 		 - Solar Panels
- - [RS-485](https://ditronix.github.io/projects/espuno-pi-zero/ESPuno-Pi-Zero-RS%E2%80%90485.html) Interface
+ - [RS-485](https://ditronix.github.io/projects/espuno-pi-zero/ESPuno-Pi-Zero-RS-485.html) Interface
 	 - Industry Standard MODBUS
 	 - [DMX](https://ditronix.github.io/projects/espuno-pi-zero/DMX-Lighting-Control.html) Lighting Controller Interface
  - [PCA9671](https://ditronix.github.io/projects/espuno-pi-zero/PCA9671-GPIO-Expander.html) GPIO Expander
