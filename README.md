@@ -1,10 +1,26 @@
 # ESPuno Pi Zero
 
+<!-- ditronix-project-overview -->
+ESPuno Pi Zero is an ESP32-C6 development board in a Raspberry Pi Zero form factor, with expansion interfaces and a wide DC input range.
+<!-- /ditronix-project-overview -->
+
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Project overview](https://docs.ditronix.net/projects/espuno-pi-zero/) · [Code docs](https://docs.ditronix.net/code/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/) · [Home Assistant](https://docs.ditronix.net/projects/espuno-pi-zero/Home-Assistant-and-ESPHome) · [FAQ](https://docs.ditronix.net/projects/espuno-pi-zero/FAQ) · [Board updates](https://docs.ditronix.net/projects/espuno-pi-zero/Updates) · [Discussions](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Processor | ESP32-C6 with wireless connectivity. |
+| Format | Pi Zero mechanical format and expansion connections. |
+| GPIO | PCA9671 GPIO expansion. |
+| Communications | RS-485 for external devices and monitoring projects. |
+| Power | 5–60 V DC input; USB for firmware development. |
+<!-- /ditronix-project-at-a-glance -->
 
 ## New for 2025!  [As seen on Kickstarter](https://www.kickstarter.com/projects/ditronix/espuno-pi-zero/)  Now on [EBay](https://www.ebay.co.uk/sch/i.html?_nkw=ESPuno+Pi+Zero)
 
