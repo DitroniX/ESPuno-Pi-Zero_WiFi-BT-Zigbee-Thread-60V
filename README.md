@@ -1,5 +1,11 @@
 # ESPuno Pi Zero
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/espuno-pi-zero/) · [Code docs](https://docs.ditronix.net/code/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/) · [Home Assistant](https://docs.ditronix.net/projects/espuno-pi-zero/Home-Assistant-and-ESPHome) · [FAQ](https://docs.ditronix.net/projects/espuno-pi-zero/FAQ) · [Discussions](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/discussions)
+<!-- /ditronix-guide-links -->
+
 ## New for 2025!  [As seen on Kickstarter](https://www.kickstarter.com/projects/ditronix/espuno-pi-zero/)  Now on [EBay](https://www.ebay.co.uk/sch/i.html?_nkw=ESPuno+Pi+Zero)
 
 **ESPuno Pi Zero** is a STEM Maker and Developer SDK board based on an Espressif ESP32-C6, featuring a wide operating voltage of 5-60V DC, powerful radio module and wrapped in a compact mechanical Pi Zero form.
