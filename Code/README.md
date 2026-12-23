@@ -1,4 +1,4 @@
-# ** ESPuno Pi Zero **
+# ESPuno Pi Zero
 
 <!-- ditronix-code-introduction -->
 Use this folder to explore the code and firmware for **ESPuno Pi Zero**. The available folders include `ArduinoIDE`, `HomeAssistant-ESPHome`, `PlatformIO`. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
