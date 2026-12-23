@@ -3,7 +3,7 @@
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/espuno-pi-zero/) · [Code docs](https://docs.ditronix.net/code/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/) · [Home Assistant](https://docs.ditronix.net/projects/espuno-pi-zero/Home-Assistant-and-ESPHome) · [FAQ](https://docs.ditronix.net/projects/espuno-pi-zero/FAQ) · [Discussions](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/discussions)
+[Project overview](https://docs.ditronix.net/projects/espuno-pi-zero/) · [Code docs](https://docs.ditronix.net/code/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/) · [Home Assistant](https://docs.ditronix.net/projects/espuno-pi-zero/Home-Assistant-and-ESPHome) · [FAQ](https://docs.ditronix.net/projects/espuno-pi-zero/FAQ) · [Board updates](https://docs.ditronix.net/projects/espuno-pi-zero/Updates) · [Discussions](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/discussions)
 <!-- /ditronix-guide-links -->
 
 ## New for 2025!  [As seen on Kickstarter](https://www.kickstarter.com/projects/ditronix/espuno-pi-zero/)  Now on [EBay](https://www.ebay.co.uk/sch/i.html?_nkw=ESPuno+Pi+Zero)
@@ -23,7 +23,6 @@ Check the DitroniX website for ESPuno Pi Zero boards, kit options and compatible
 ## Product Information
 
 
-[**For Latest Project Updates - Click Here**](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V?tab=readme-ov-file#updates)
 
 ESPuno Pi Zero - Pre-Production
 ![ESPuno Pi Zero - Pre-Production](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/blob/main/Datasheets%20and%20Information/ESPuno%20Pi%20Zero%20-%20Production%20-%20Angled.jpg)

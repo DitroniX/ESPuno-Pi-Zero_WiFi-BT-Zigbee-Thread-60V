@@ -7,7 +7,7 @@ Use this folder to explore the code and firmware for **ESPuno Pi Zero**. The ava
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/espuno-pi-zero/) · [Board devices](https://docs.ditronix.net/projects/espuno-pi-zero/Board-Devices-and-Functions) · [Home Assistant](https://docs.ditronix.net/projects/espuno-pi-zero/Home-Assistant-and-ESPHome) · [FAQ](https://docs.ditronix.net/projects/espuno-pi-zero/FAQ) · [Discussions](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/discussions)
+[Project overview](https://docs.ditronix.net/projects/espuno-pi-zero/) · [Board devices](https://docs.ditronix.net/projects/espuno-pi-zero/Board-Devices-and-Functions) · [Home Assistant](https://docs.ditronix.net/projects/espuno-pi-zero/Home-Assistant-and-ESPHome) · [FAQ](https://docs.ditronix.net/projects/espuno-pi-zero/FAQ) · [Board updates](https://docs.ditronix.net/projects/espuno-pi-zero/Updates) · [Discussions](https://github.com/DitroniX/ESPuno-Pi-Zero_WiFi-BT-Zigbee-Thread-60V/discussions)
 <!-- /ditronix-guide-links -->
 
 <!-- ditronix-code-index -->
